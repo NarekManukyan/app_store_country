@@ -17,7 +17,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  app_store_country: ^0.0.2
+  app_store_country: ^1.0.0
 ```
 
 Then run `flutter pub get`.

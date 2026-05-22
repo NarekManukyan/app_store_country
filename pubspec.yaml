@@ -1,6 +1,6 @@
 name: app_store_country
 description: "A Flutter plugin to get the App Store storefront country code."
-version: 0.0.2
+version: 1.0.0
 homepage: https://github.com/NarekManukyan/app_store_country
 repository: https://github.com/NarekManukyan/app_store_country
 issue_tracker: https://github.com/NarekManukyan/app_store_country/issues
@@ -20,7 +20,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  plugin_platform_interface: ^2.0.2
+  plugin_platform_interface: ^2.1.8
 
 dev_dependencies:
   flutter_test:

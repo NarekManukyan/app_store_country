@@ -1,3 +1,12 @@
+## 1.0.0
+
+* First stable release. Public API is now considered stable.
+* Bump `plugin_platform_interface` constraint to `^2.1.8`.
+* Example: bump `cupertino_icons` to `^1.0.9`.
+* iOS: add required `FlutterFramework` Swift Package Manager dependency.
+* Tests: replace broken host-platform test with platform-interface, host-aware, and external payment configuration coverage.
+* No public API or runtime behavior changes since `0.0.2`.
+
 ## 0.0.2
 
 * Package README: add badges (Pub Version, License, Platform).
